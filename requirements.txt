@@ -1,0 +1,6 @@
+# training / evaluation env (GPU)
+torch>=2.3
+opencv-python-headless
+numpy
+scipy
+# Akida env (separate conda env, Python 3.11): pip install metatf==2.19.3 opencv-python-headless scipy

@@ -1,0 +1,10 @@
+{
+  "akida_version": "2.19.3",
+  "bits": 8,
+  "port_max_abs_diff_torch_vs_keras": 1.5735626220703125e-05,
+  "heatmap_mae_float_vs_akida": 0.0010318361455574632,
+  "strongest_peak_same_cell_float_vs_akida": 0.98046875,
+  "akida_layers": 21,
+  "akida_model_file": "runs/v3/akida/event_drone_akida_8bit.fbz",
+  "akida_model_kb": 121.3
+}
